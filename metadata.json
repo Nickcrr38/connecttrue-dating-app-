@@ -1,0 +1,5 @@
+{
+  "name": "ConnectTrue",
+  "description": "A modern, fully-featured dating and social connection app for users 20+. It features mandatory (simulated) face verification, AI-powered bio generation with Gemini, interest-based groups, live streaming, and a rewards system, all for free.",
+  "requestFramePermissions": []
+}

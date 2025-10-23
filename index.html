@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectTrue</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-pink': '#ec4899',
+              'brand-purple': '#8b5cf6',
+              'brand-orange': '#f97316',
+              'brand-cyan': '#22d3ee',
+              'dark-bg': '#111827',
+              'dark-card': '#1f2937',
+              'dark-overlay': 'rgba(0,0,0,0.7)',
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-in-out',
+              'fade-in-slow': 'fadeIn 1s ease-in-out',
+              'scale-up': 'scaleUp 0.3s ease-out',
+              'slide-in-bottom': 'slideInBottom 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+              'scanner': 'scanner 2s infinite linear',
+              'slide-in-right': 'slideInRight 0.3s ease-out',
+              'pulse-slow': 'pulse-custom 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              scaleUp: {
+                '0%': { transform: 'scale(0.9)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              },
+              slideInBottom: {
+                '0%': { transform: 'translateY(100%)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              scanner: {
+                '0%': { top: '0%', bottom: '100%' },
+                '50%': { top: '100%', bottom: '0%' },
+                '100%': { top: '0%', bottom: '100%' },
+              },
+              slideInRight: {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(0)' },
+              },
+              'pulse-custom': {
+                '50%': { opacity: '.8' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.546.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-900">
+    <div id="root" class="min-h-screen"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
